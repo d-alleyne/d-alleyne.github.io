@@ -1,325 +1,148 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="dark">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Damien Alleyne - Senior Software Engineer & Platform Builder</title>
-
-    <!-- SEO Meta Tags -->
-    <meta name="description" content="Senior software engineer with 12+ years experience, ex-WordPress.com i18n team. Builds production LLM pipelines with multi-provider model routing.">
-    <meta name="keywords" content="software engineer, applied AI, LLM engineering, LLM pipelines, model routing, AI products, platform engineering, automation systems, WordPress internationalization, enterprise solutions">
-    <meta name="author" content="Damien Alleyne">
-
-    <!-- Open Graph Tags -->
-    <meta property="og:title" content="Damien Alleyne - Senior Software Engineer & Platform Builder">
-    <meta property="og:description" content="Senior software engineer with 12+ years experience, ex-WordPress.com i18n team. Builds production LLM pipelines with multi-provider model routing.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://alleyne.dev/og.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:url" content="https://alleyne.dev">
-
-    <!-- Twitter Card Tags -->
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Damien Alleyne - Senior Software Engineer & Platform Builder">
-    <meta name="twitter:description" content="Senior software engineer with 12+ years experience, ex-WordPress.com i18n team. Builds production LLM pipelines with multi-provider model routing.">
-    <meta name="twitter:image" content="https://alleyne.dev/og.png">
-
-    <!-- Google Fonts — Geist Sans + Geist Mono -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="styles.css">
-    <link rel="preload" href="https://github.com/d-alleyne.png" as="image">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Damien Alleyne - Senior Software Engineer</title>
+<meta name="description" content="Senior software engineer with over a decade on production web systems, including WordPress.com. Builds and runs AI products, and works remotely from Barbados.">
+<meta name="author" content="Damien Alleyne">
+<link rel="canonical" href="https://alleyne.dev/">
+<meta property="og:title" content="Damien Alleyne - Senior Software Engineer">
+<meta property="og:description" content="Senior software engineer with over a decade on production web systems, including WordPress.com. Builds and runs AI products, and works remotely from Barbados.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alleyne.dev/">
+<meta property="og:image" content="https://alleyne.dev/og.png?v=2027">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Damien Alleyne - Senior Software Engineer">
+<meta name="twitter:description" content="Senior software engineer with over a decade on production web systems, including WordPress.com. Builds and runs AI products, and works remotely from Barbados.">
+<meta name="twitter:image" content="https://alleyne.dev/og.png?v=2027">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=2027">
+<script>
+try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+// Sections that moved or were renamed in the 2027 redesign.
+const moved = { '#ask': '/ask/', '#building': '/#projects', '#about': '/#experience', '#links': '/#writing' }[location.hash];
+if (moved) location.replace(moved);
+</script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="nav">
-        <div class="nav-container">
-            <a href="#home" class="nav-logo">DA</a>
-            <div class="nav-menu">
-                <a href="#ask" class="nav-link">Ask Damien</a>
-                <a href="#building" class="nav-link">Projects</a>
-                <a href="#about" class="nav-link">About</a>
-                <a href="#links" class="nav-link">Links</a>
-                <a href="#contact" class="nav-link nav-link-accent">Contact</a>
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <svg class="theme-icon icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
-                    <svg class="theme-icon icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
-                </button>
-            </div>
-            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
-                <span></span>
-                <span></span>
-                <span></span>
-            </button>
-        </div>
-    </nav>
+<header><div class="wrap">
+ <a class="name" href="/">Damien Alleyne</a>
+ <a href="/#projects">Projects</a>
+ <a class="exp" href="/#experience">Experience</a>
+ <a class="opt" href="/#writing">Writing</a>
+ <a class="opt" href="/#contact">Contact</a>
+ <button id="theme" type="button" aria-label="Switch colour theme">Light</button>
+</div></header>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-image fade-in">
-                    <div class="profile-pic-container">
-                        <img src="https://github.com/d-alleyne.png"
-                             alt="Damien Alleyne Profile Picture"
-                             class="profile-pic"
-                             loading="eager"
-                             decoding="async"
-                             onload="this.style.opacity='1'"
-                             onerror="this.style.opacity='1'">
-                    </div>
-                </div>
-                <div class="hero-text">
-                    <h1 class="hero-name fade-in">Damien Alleyne</h1>
-                    <h2 class="hero-title fade-in">Senior Software Engineer & Platform Builder</h2>
-                    <p class="hero-subtitle fade-in">Building AI-powered tools and scalable systems</p>
-                    <div class="hero-buttons fade-in">
-                        <a href="cv.pdf" target="_blank" class="btn btn-primary">View CV</a>
-                        <a href="https://github.com/d-alleyne" target="_blank" class="btn btn-secondary">View Code</a>
-                        <a href="https://blog.alleyne.dev" target="_blank" class="btn btn-secondary">Technical Writing</a>
-                        <a href="https://linkedin.com/in/damienalleyne" target="_blank" class="btn btn-secondary">LinkedIn</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<main>
+<div class="wrap hero" id="home">
+ <div>
+  <h1>Senior software engineer building products with AI.</h1>
+  <p>I'm Damien. I've spent over a decade on production web systems, including WordPress.com. I work remotely from Barbados (UTC-4).</p>
+  <div class="row"><a class="btn main" href="/cv.pdf" target="_blank" rel="noopener">View CV</a><a class="btn ghost" href="https://linkedin.com/in/damienalleyne" target="_blank" rel="noopener">LinkedIn</a></div>
+ </div>
+ <img src="/assets/damien.webp?v=2027" width="460" height="460" alt="Damien Alleyne">
+</div>
 
-    <!-- Ask Damien Section (right after hero) -->
-    <section id="ask" class="ask-damien">
-        <div class="container">
-            <div class="ask-content">
-                <div class="ask-label">AI-Powered</div>
-                <h2 class="section-title">Ask Damien</h2>
-                <p class="ask-subtitle">Have a question about my experience, skills, or fit for a role? Every answer is grounded in my actual work history.</p>
+<section class="wrap" id="projects">
+ <h2>Projects</h2>
+ <p class="soft">I design, build and run these myself, using AI coding agents (Claude Code and Codex) to write the code.</p>
 
-                <div class="ask-mode-tabs" role="tablist">
-                    <button class="ask-tab active" role="tab" aria-selected="true" data-mode="ask">Ask a question</button>
-                    <button class="ask-tab" role="tab" aria-selected="false" data-mode="jd">Paste a job description</button>
-                </div>
+ <article class="lead">
+  <div class="shot"><img class="d" src="/assets/projects/banking-in-bim-dark.webp?v=2027" loading="lazy" width="1500" height="938" alt="Banking in BIM homepage"><img class="l" src="/assets/projects/banking-in-bim.webp?v=2027" loading="lazy" width="1500" height="938" alt="Banking in BIM homepage"></div>
+  <div>
+   <h3>Banking in BIM</h3>
+   <p>A site that compares bank accounts and credit cards from 11 financial institutions in Barbados.</p>
+   <p>AI extracts the rates that banks publish, and I check them against the source. Some rates aren't published, so I collect those myself.</p>
+   <p class="fact">About 1,900 visitors from Barbados in the past year.</p>
+   <p class="tags">Next.js, TypeScript, Cloudflare</p>
+   <a class="link" href="https://bankinginbim.com" target="_blank" rel="noopener">Visit bankinginbim.com</a>
+  </div>
+ </article>
 
-                <div class="ask-chips" id="askChips">
-                    <button class="ask-chip" role="button">What's his React experience?</button>
-                    <button class="ask-chip" role="button">Tell me about the Receipt Tracker</button>
-                    <button class="ask-chip" role="button">Is he a good fit for a senior role?</button>
-                    <button class="ask-chip" role="button">What are his weaknesses?</button>
-                    <button class="ask-chip" role="button">What has he built with AI?</button>
-                    <button class="ask-chip" role="button">What kind of teams has he worked on?</button>
-                </div>
+ <div class="pair">
+  <article>
+   <div class="shot"><img src="/assets/projects/receipt-tracker.webp?v=2027" loading="lazy" width="1500" height="938" alt="Receipt Tracker scan screen"></div>
+   <h3>Receipt Tracker</h3>
+   <p>Take a photo of a receipt and a vision model turns it into items, prices and spending categories. The prompt has to handle abbreviated names and items split over several lines.</p>
+   <p>I keep a set of real receipts with the correct values checked by hand, and run it before every prompt or model change.</p>
+   <p class="fact">I use it every day.</p>
+   <p class="tags">React, TypeScript, Hono, Cloudflare Workers, D1, Gemini</p>
+   <a class="link" href="https://app.bankinginbim.com" target="_blank" rel="noopener">Try Receipt Tracker</a>
+  </article>
+  <article>
+   <div class="shot"><img class="d" src="/assets/projects/globalremote-dark.webp?v=2027" loading="lazy" width="1500" height="938" alt="GlobalRemote job board"><img class="l" src="/assets/projects/globalremote.webp?v=2027" loading="lazy" width="1500" height="938" alt="GlobalRemote job board"></div>
+   <h3>GlobalRemote</h3>
+   <p>A job board that shows which countries a remote job is open to, and how the interviews work, before you apply.</p>
+   <p>Listings are collected on a schedule, and AI pulls out the salary, location limits and interview steps. I benchmark models before choosing one, and two backups take over if it fails.</p>
+   <p class="fact">The AI models cost about $0.20 a month.</p>
+   <p class="tags">AI classification, scheduled data collection</p>
+   <a class="link" href="https://jobs.alleyne.dev" target="_blank" rel="noopener">Browse GlobalRemote</a>
+  </article>
+ </div>
 
-                <div class="ask-input-area" id="askInputArea">
-                    <label for="askInput" class="sr-only">Ask a question about Damien</label>
-                    <input type="text" id="askInput" class="ask-input" placeholder="Ask anything about my experience, projects, or skills…" maxlength="2000" aria-label="Ask a question about Damien">
-                    <span class="ask-char-count" id="askCharCount"></span>
-                    <button class="ask-send" id="askSend" aria-label="Send question">Ask</button>
-                </div>
+ <article class="ask-card">
+   <div><h3>Ask Damien</h3>
+   <p>An AI assistant that answers questions about my work. Paste in a job description and it compares the role with my experience, including what I'm missing.</p></div>
+   <a class="btn ghost" href="/ask/">Ask a question</a>
+ </article>
+</section>
 
-                <div class="ask-jd-area" id="askJdArea" style="display: none;">
-                    <label for="askJdInput" class="sr-only">Paste a job description</label>
-                    <textarea id="askJdInput" class="ask-jd-input" placeholder="Paste a job description here and I'll analyze how well Damien fits the requirements…" maxlength="5000" rows="6" aria-label="Paste a job description"></textarea>
-                    <div class="ask-jd-footer">
-                        <span class="ask-char-count" id="askJdCharCount"></span>
-                        <button class="ask-send" id="askJdSend" aria-label="Analyze job description">Analyze Fit</button>
-                    </div>
-                </div>
+<section class="wrap" id="experience">
+ <h2>Experience</h2>
+ <div class="jobs">
+  <div class="job"><div><h3>Damien Alleyne Consulting</h3><p class="when">April 2022 to present</p></div>
+   <div><strong>Founder and Senior Software Engineer</strong><ul><li>Build and run the products above. Moved separate model integrations onto one OpenRouter gateway with an ordered fallback.</li><li>Built a private job-matching tool in Python and chose its main model by testing 10 candidates from 6 providers.</li><li>Delivered a client automation project on Make, from requirements to handover.</li></ul></div></div>
+  <div class="job"><div><h3>Automattic (WordPress.com)</h3><p class="when">April 2022 to April 2025, contract</p></div>
+   <div><strong>Senior Software Engineer, Internationalization</strong><ul><li>Worked on the tools that serve WordPress.com in 120+ languages to 50M+ users.</li><li>Reworked theme search to run in the user's own language. Click-through on non-English searches rose 18%.</li><li>Built a PHP linter that caught text missing its translation call before it became a bug report.</li></ul></div></div>
+  <div class="job"><div><h3>Northern Light Group</h3><p class="when">March 2012 to December 2021</p></div>
+   <div><strong>Full-Stack Developer, previously Data Engineer</strong><ul><li>Built and maintained research portals for Fortune 500 companies in PHP, MySQL and React.</li><li>Ran single sign-on (SAML 2.0) for each client and brought new clients onto it.</li><li>Traced a memory leak in a client's Node.js system to its file-handling code and fixed it.</li></ul></div></div>
+  <div class="job edu"><h3>Education</h3><p>MPhil in Electronics and BSc in Information Technology and Electronics, University of the West Indies</p></div>
+ </div>
+</section>
 
-                <div class="ask-conversation" id="askConversation" role="log" aria-live="polite" aria-label="Conversation with AI assistant"></div>
+<div class="band"><section class="wrap" id="skills">
+ <h2>Skills</h2>
+ <div class="skills">
+  <div><h3>Languages and frameworks</h3><p class="soft">TypeScript, JavaScript, Python, PHP, Node.js, React, Next.js</p></div>
+  <div><h3>AI integration</h3><p class="soft">Model routing and fallbacks, data extraction from images and text, LLM evaluation and benchmarking, OpenRouter, Ollama, promptfoo</p></div>
+  <div><h3>Backend and data</h3><p class="soft">REST APIs, Hono, Cloudflare Workers and D1, Drizzle, MySQL, SQLite, Elasticsearch</p></div>
+  <div><h3>Delivery and automation</h3><p class="soft">Docker, GitHub Actions, Make, n8n, Claude Code, Codex</p></div>
+ </div>
+</section></div>
 
-                <div class="ask-status" id="askStatus"></div>
-            </div>
-        </div>
-    </section>
+<section class="wrap" id="writing">
+ <h2>Writing</h2>
+ <div class="posts">
+  <a href="https://blog.alleyne.dev/code-test-prompt-all-agreed" target="_blank" rel="noopener"><h3>My Code, My Test, and My Prompt All Agreed. All Three Were Wrong.</h3><p>A cheaper model seemed to get my receipt totals wrong by $88. The bug was in my own check.</p></a>
+  <a href="https://blog.alleyne.dev/the-job-isn-t-writing-code-it-s-knowing-when-the-ai-is-wrong" target="_blank" rel="noopener"><h3>The Job Isn't Writing Code. It's Knowing When the AI Is Wrong.</h3><p>Three times I overrode an AI coding agent's suggestion, and why.</p></a>
+  <a href="https://blog.alleyne.dev/i-benchmarked-6-llms-to-automate-my-job-board-for-035month" target="_blank" rel="noopener"><h3>I Benchmarked 6 LLMs to Automate My Job Board for $0.35/Month</h3><p>How I chose the first models behind GlobalRemote.</p></a>
+ </div>
+ <a class="link" href="https://blog.alleyne.dev" target="_blank" rel="noopener">All posts</a>
+</section>
 
-    <!-- Recent Projects Section -->
-    <section id="building" class="building">
-        <div class="container-wide">
-            <h2 class="section-title">Recent Projects</h2>
-            <div class="building-grid">
-                <a href="https://app.bankinginbim.com" target="_blank" class="building-card">
-                    <div class="card-thumb">
-                        <img src="assets/projects/receipt-tracker.webp" alt="Receipt Tracker app showing the scan-receipt screen" width="1280" height="800" loading="lazy" decoding="async">
-                        <span class="card-external-link" aria-hidden="true">↗</span>
-                    </div>
-                    <div class="card-body">
-                        <h3>Receipt Tracker</h3>
-                        <p>AI-powered receipt scanner built for Bajan stores. Photograph a receipt from PriceSmart, Massy, or Chefette and get every line item extracted, categorised, and tracked automatically.</p>
-                        <div class="tech-stack">React · TypeScript · Cloudflare Workers · AI/OCR</div>
-                    </div>
-                </a>
-                <a href="https://jobs.alleyne.dev" target="_blank" class="building-card">
-                    <div class="card-thumb">
-                        <img class="thumb-light" src="assets/projects/globalremote.webp" alt="GlobalRemote job board with interview, salary, and geographic filters" width="1280" height="800" decoding="async">
-                        <img class="thumb-dark" src="assets/projects/globalremote-dark.webp" alt="GlobalRemote job board with interview, salary, and geographic filters" width="1280" height="800" decoding="async">
-                        <span class="card-external-link" aria-hidden="true">↗</span>
-                    </div>
-                    <div class="card-body">
-                        <h3>GlobalRemote</h3>
-                        <p>Remote job board with interview-process, geographic-eligibility, and salary transparency on every listing.</p>
-                        <div class="tech-stack">React · TypeScript · Interview Transparency</div>
-                    </div>
-                </a>
-                <a href="https://bankinginbim.com" target="_blank" class="building-card">
-                    <div class="card-thumb">
-                        <img class="thumb-light" src="assets/projects/banking-in-bim.webp" alt="Banking in BIM homepage comparing Barbados financial products" width="1280" height="800" decoding="async">
-                        <img class="thumb-dark" src="assets/projects/banking-in-bim-dark.webp" alt="Banking in BIM homepage comparing Barbados financial products" width="1280" height="800" decoding="async">
-                        <span class="card-external-link" aria-hidden="true">↗</span>
-                    </div>
-                    <div class="card-body">
-                        <h3>Banking in BIM</h3>
-                        <p>Financial comparison platform for Barbados market. Migrated from WordPress to Next.js with automated verification workflows.</p>
-                        <div class="tech-stack">Next.js · Cloudflare Pages · Playwright</div>
-                    </div>
-                </a>
-                <div class="building-card building-card-non-clickable">
-                    <div class="card-thumb card-thumb-diagram">
-                        <svg viewBox="0 0 320 200" fill="none" role="img" aria-label="Automation reading a calendar and task list through an LLM into a daily brief" preserveAspectRatio="xMidYMid meet">
-                            <path d="M 80 60 C 120 60, 120 100, 136 100" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <path d="M 80 140 C 120 140, 120 100, 136 100" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round" fill="none"/>
-                            <line x1="184" y1="100" x2="240" y2="100" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <rect x="40" y="40" width="40" height="40" rx="6" fill="var(--bg-surface)" stroke="var(--border-hover)" stroke-width="2"/>
-                            <line x1="40" y1="52" x2="80" y2="52" stroke="var(--border-hover)" stroke-width="2"/>
-                            <line x1="50" y1="36" x2="50" y2="42" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <line x1="70" y1="36" x2="70" y2="42" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="50" cy="62" r="2" fill="var(--border-hover)"/>
-                            <circle cx="60" cy="62" r="2" fill="var(--border-hover)"/>
-                            <circle cx="70" cy="62" r="2" fill="var(--border-hover)"/>
-                            <circle cx="50" cy="71" r="2" fill="var(--border-hover)"/>
-                            <circle cx="60" cy="71" r="2" fill="var(--accent)"/>
-                            <circle cx="70" cy="71" r="2" fill="var(--border-hover)"/>
-                            <rect x="40" y="120" width="40" height="40" rx="6" fill="var(--bg-surface)" stroke="var(--border-hover)" stroke-width="2"/>
-                            <path d="M 47 131 l 2 2 l 4 -4" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <line x1="58" y1="131" x2="72" y2="131" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M 47 141 l 2 2 l 4 -4" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <line x1="58" y1="141" x2="72" y2="141" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <path d="M 47 151 l 2 2 l 4 -4" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                            <line x1="58" y1="151" x2="68" y2="151" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <circle cx="160" cy="100" r="24" fill="var(--bg-surface)" stroke="var(--accent)" stroke-width="2"/>
-                            <path d="M 160 88 C 160 94 163 97 169 97 C 163 97 160 100 160 106 C 160 100 157 97 151 97 C 157 97 160 94 160 88 Z" fill="var(--accent)"/>
-                            <path d="M 170 87 C 170 89 171 90 173 90 C 171 90 170 91 170 93 C 170 91 169 90 167 90 C 169 90 170 89 170 87 Z" fill="var(--accent)" opacity="0.75"/>
-                            <rect x="240" y="75" width="40" height="50" rx="6" fill="var(--bg-surface)" stroke="var(--border-hover)" stroke-width="2"/>
-                            <line x1="248" y1="87" x2="272" y2="87" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/>
-                            <line x1="248" y1="97" x2="272" y2="97" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                            <line x1="248" y1="107" x2="264" y2="107" stroke="var(--border-hover)" stroke-width="2" stroke-linecap="round"/>
-                        </svg>
-                    </div>
-                    <div class="card-body">
-                        <h3>Client Automation</h3>
-                        <p>A scheduled Make automation for a consulting client: it reads their calendar and tasks, runs them through an LLM, and sends a daily priority brief, running in the client's own workspace.</p>
-                        <div class="tech-stack">Make · OpenAI</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About</h2>
-            <div class="about-content">
-                <p class="about-text">
-                    Software engineer with 12+ years experience across platform engineering and applied AI. Delivered enterprise solutions for Fortune 500 research portals (Northern Light) and spent three years on WordPress.com's Internationalization team, improving localization features for a platform serving 50M+ users across 120+ languages. Now building production LLM systems: a receipt-scanning budget app and a salary-transparent job board with real users, alongside a personal LLM-scored job pipeline, routing across Gemini, Claude, and OpenAI models on benchmarked accuracy and cost.
-                </p>
-                <div class="tech-badges">
-                    <span class="tech-badge">PHP</span>
-                    <span class="tech-badge">Node.js</span>
-                    <span class="tech-badge">TypeScript</span>
-                    <span class="tech-badge">React</span>
-                    <span class="tech-badge">WordPress</span>
-                    <span class="tech-badge">Docker</span>
-                    <span class="tech-badge">n8n</span>
-                    <span class="tech-badge">Make</span>
-                    <span class="tech-badge">Cloudflare Workers</span>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Links Section -->
-    <section id="links" class="links">
-        <div class="container-wide">
-            <h2 class="section-title">Links</h2>
-            <div class="links-grid">
-                <a href="https://blog.alleyne.dev" target="_blank" class="link-card">
-                    <div class="card-external-link">↗</div>
-                    <h3>Technical Blog</h3>
-                    <p>Deep dives into LLM workflows, automation, and platform engineering</p>
-                </a>
-                <a href="https://linkedin.com/in/damienalleyne" target="_blank" class="link-card">
-                    <div class="card-external-link">↗</div>
-                    <h3>LinkedIn</h3>
-                    <p>Professional network and career highlights</p>
-                </a>
-                <a href="https://github.com/d-alleyne" target="_blank" class="link-card">
-                    <div class="card-external-link">↗</div>
-                    <h3>GitHub</h3>
-                    <p>Open source projects and code repositories</p>
-                </a>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2 class="section-title">Contact</h2>
-            <div class="contact-content">
-                <p class="contact-intro">Open to discussing projects, collaborations, and technical partnerships.</p>
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <span class="contact-label">Response Time</span>
-                        <span>Usually within 24 hours</span>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-label">Best For</span>
-                        <span>Remote senior roles, applied AI consulting, automation design</span>
-                    </div>
-                    <div class="contact-item">
-                        <span class="contact-label">Quick Chat</span>
-                        <a href="https://t.me/dalleyne" target="_blank" class="accent-link">Message on Telegram</a>
-                    </div>
-                </div>
-                <form class="contact-form" action="https://formspree.io/f/xldlywwb" method="POST">
-                    <input type="hidden" name="_subject" value="New contact form submission from alleyne.dev" />
-                    <input type="hidden" name="_next" value="#contact" />
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-                    <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025–<span id="currentYear"></span> DAMIEN ALLEYNE CONSULTING Inc.</p>
-                <div class="footer-links">
-                    <a href="#ask">Ask Damien</a>
-                    <a href="#building">Projects</a>
-                    <a href="#about">About</a>
-                    <a href="#contact">Contact</a>
-                </div>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
-    <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cce8622d1ca74d15af94d3ecf7af21bc"}'></script><!-- End Cloudflare Web Analytics -->
+<section class="wrap contact" id="contact">
+ <div><h2>Contact</h2>
+  <p>I'm open to senior remote roles and applied AI consulting. I usually reply within 24 hours.</p>
+  <nav aria-label="Profiles"><a class="link" href="https://t.me/dalleyne" target="_blank" rel="noopener">Message me on Telegram</a><a class="link" href="https://github.com/d-alleyne" target="_blank" rel="noopener">See my GitHub</a></nav></div>
+ <form id="mail" action="https://formspree.io/f/xldlywwb" method="POST">
+  <input type="hidden" name="_subject" value="New contact form submission from alleyne.dev">
+  <input type="hidden" name="_next" value="https://alleyne.dev/#contact">
+  <label>Name<input name="name" autocomplete="name" required></label>
+  <label>Email<input type="email" name="email" autocomplete="email" required></label>
+  <label>Message<textarea name="message" rows="5" required></textarea></label>
+  <button class="btn main" type="submit">Send message</button>
+  <p class="note" role="status"></p>
+ </form>
+</section>
+</main>
+<footer><div class="wrap">&copy; Damien Alleyne Consulting Inc., Barbados</div></footer>
+<script src="/script.js?v=2027"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cce8622d1ca74d15af94d3ecf7af21bc"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

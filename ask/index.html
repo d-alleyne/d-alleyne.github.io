@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ask Damien - Damien Alleyne</title>
+<meta name="description" content="An AI assistant that answers questions about Damien Alleyne's work, or compares a job description with his experience.">
+<meta name="author" content="Damien Alleyne">
+<link rel="canonical" href="https://alleyne.dev/ask/">
+<meta property="og:title" content="Ask Damien - Damien Alleyne">
+<meta property="og:description" content="An AI assistant that answers questions about Damien Alleyne's work, or compares a job description with his experience.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://alleyne.dev/ask/">
+<meta property="og:image" content="https://alleyne.dev/og.png?v=2027">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ask Damien - Damien Alleyne">
+<meta name="twitter:description" content="An AI assistant that answers questions about Damien Alleyne's work, or compares a job description with his experience.">
+<meta name="twitter:image" content="https://alleyne.dev/og.png?v=2027">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css?v=2027">
+<script>
+try { if (localStorage.getItem('theme') === 'light') document.documentElement.dataset.theme = 'light'; } catch {}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="name" href="/">Damien Alleyne</a>
+ <a href="/#projects">Projects</a>
+ <a class="exp" href="/#experience">Experience</a>
+ <a class="opt" href="/#writing">Writing</a>
+ <a class="opt" href="/#contact">Contact</a>
+ <button id="theme" type="button" aria-label="Switch colour theme">Light</button>
+</div></header>
+
+<main class="wrap ask">
+ <a class="link back" href="/">Back to the homepage</a>
+ <h1>Ask Damien</h1>
+ <p class="intro">This is an AI assistant that answers from my CV and project notes. It can get things wrong, so check anything important with me.</p>
+ <div class="tabs" role="group" aria-label="What to ask"><button type="button" aria-pressed="true" data-mode="question">Ask a question</button><button type="button" aria-pressed="false" data-mode="job">Compare a job</button></div>
+ <div class="chips"><button type="button">What did you do at Automattic?</button><button type="button">How do you test AI output?</button><button type="button">Which models have you used in production?</button></div>
+ <div id="answers" role="log" aria-label="Answers"></div>
+ <form id="chat">
+  <label><span>Your question</span><textarea rows="3" required></textarea></label>
+  <button class="btn main" type="submit">Ask</button>
+  <p class="note" role="status"></p>
+ </form>
+</main>
+<footer><div class="wrap">&copy; Damien Alleyne Consulting Inc., Barbados</div></footer>
+<script src="/script.js?v=2027"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "cce8622d1ca74d15af94d3ecf7af21bc"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>
