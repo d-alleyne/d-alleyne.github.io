@@ -4,8 +4,8 @@ const $ = (selector) => document.querySelector(selector);
 const themeButton = $('#theme');
 const isLight = () => document.documentElement.dataset.theme === 'light';
 const labelTheme = () => {
-    themeButton.textContent = isLight() ? 'Dark' : 'Light';
-    themeButton.setAttribute('aria-label', `${themeButton.textContent} theme`);
+    themeButton.title = `Switch to ${isLight() ? 'dark' : 'light'} theme`;
+    themeButton.setAttribute('aria-label', themeButton.title);
 };
 themeButton.addEventListener('click', () => {
     const theme = isLight() ? 'dark' : 'light';

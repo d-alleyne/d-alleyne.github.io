@@ -22,7 +22,7 @@ header a{text-decoration:none;font-size:15px;color:var(--soft);padding:10px 0}
 header a:hover{color:var(--ink)}
 header .name{font-weight:600;font-size:17px;color:var(--ink);margin-right:auto;letter-spacing:-.02em;white-space:nowrap}
 button{font:inherit;cursor:pointer}
-#theme{background:none;border:1px solid var(--line);border-radius:6px;color:var(--soft);font-size:14px;height:40px;width:64px}
+#theme{background:none;border:1px solid var(--line);border-radius:6px;color:var(--soft);display:grid;place-items:center;padding:0;height:40px;width:40px}
 #theme:hover{color:var(--ink);border-color:var(--field)}
 
 .btn{display:inline-flex;align-items:center;justify-content:center;height:48px;padding:0 24px;border-radius:6px;font-weight:500;font-size:16px;text-decoration:none;border:1px solid transparent;transition:transform .15s,opacity .15s;white-space:nowrap}
