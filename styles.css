@@ -20,7 +20,7 @@ header{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px s
 header .wrap{height:64px;display:flex;align-items:center;gap:28px}
 header a{text-decoration:none;font-size:15px;color:var(--soft);padding:10px 0}
 header a:hover{color:var(--ink)}
-header .name{font-weight:600;font-size:17px;color:var(--ink);margin-right:auto;letter-spacing:-.02em;white-space:nowrap}
+header .name{font-weight:600;font-size:17px;color:var(--ink);margin-right:auto;letter-spacing:-.02em;white-space:nowrap;flex-shrink:0}
 button{font:inherit;cursor:pointer}
 #theme{background:none;border:1px solid var(--line);border-radius:6px;color:var(--soft);display:grid;place-items:center;padding:0;height:40px;width:40px}
 #theme:hover{color:var(--ink);border-color:var(--field)}
@@ -127,5 +127,5 @@ footer{border-top:1px solid var(--line);padding-block:28px;font-size:14px;color:
  .job{grid-template-columns:minmax(0,1fr);gap:8px}.contact{gap:36px}.skills{gap:26px}
  h2{font-size:28px}.lead h3{font-size:24px}
 }
-@media(max-width:380px){header .exp{display:none}}
+@media(max-width:359px){header a[href="/#projects"]{display:none}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
