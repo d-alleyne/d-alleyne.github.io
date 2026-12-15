@@ -36,7 +36,7 @@ if (contactForm) {
             note.textContent = "Thanks, your message was sent. I'll reply soon.";
         } catch (err) {
             console.error('Contact form failed:', err);
-            note.textContent = "Your message wasn't sent. Please try again, or message me on Telegram.";
+            note.textContent = "Your message wasn't sent. Please try again, or message me on WhatsApp or Telegram.";
         } finally {
             button.disabled = false;
             button.textContent = 'Send message';
