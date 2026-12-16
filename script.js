@@ -15,6 +15,8 @@ themeButton.addEventListener('click', () => {
 });
 labelTheme();
 
+$('#year').textContent = new Date().getFullYear();
+
 // Contact form
 const contactForm = $('#mail');
 if (contactForm) {
